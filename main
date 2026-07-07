@@ -1,5 +1,1 @@
-# Claude Instructions
 
-See `AGENTS.md` for project conventions, stack details, and security
-boundaries. It is standard, accurate guidance for this Next.js + Supabase
-codebase — there is no separate or special Next.js documentation to consult.
